@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Find critical regressions behind equal pass rates  
+> **[View Skill Stress Test Pro · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_0)**
+
 Five agent evaluation skills for comparing releases, detecting routing conflicts and catching regressions before deployment.
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#skill-stress-test) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
@@ -32,13 +37,7 @@ Review the [instructions](skills/agent-skill-benchmark-lab/SKILL.md) before inst
 | [agent-skill-architect](skills/agent-skill-architect/SKILL.md) | Design a reusable skill for reviewing supplier invoices. |
 | [agent-skill-lifecycle-manager](skills/agent-skill-lifecycle-manager/SKILL.md) | Plan a migration for a skill that drops an output field. |
 
-## Optional Pro workflow
-
-The free instructions work independently. For repeated checks, the Pro package adds local CSV processing, an Excel template and an example report.
-
-- $24.99 · [Compare paired skill tests and flag critical regressions](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=skillstresstest)
-
-I may earn a commission if you register through this link and make a qualifying purchase.
+**[Find critical regressions behind equal pass rates · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Verify your copy
 
