@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+<a href="https://sebguo.github.io/agent-skills/media/skill-stress-test-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/skill-stress-test-pro.png" alt="Skill Stress Test Pro" title="Skill Stress Test Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-skill-stress-test-pro)**
+
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Find critical regressions behind equal pass rates  
