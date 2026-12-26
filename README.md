@@ -36,4 +36,6 @@ Review the [instructions](skills/agent-skill-benchmark-lab/SKILL.md) before inst
 
 Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
 
-[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
+[All skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
+
+[Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.

@@ -11,3 +11,15 @@ Assign a primary skill by requested output and narrowest matching authority. All
 For every collision give one prompt per winner, a near miss, the expected routing and a minimal description edit. Test both directions before recommending a merge. Preserve separate triggers where permissions differ. Report predicted routes unless actual invocations were observed.
 
 Example: “Check CAC in this line” belongs to a metrics reviewer. “Shorten the verified line” belongs to an editor. “Check and shorten” requires evidence review first, then editing with the original denominator.
+
+## Decision checks
+
+Compare adjacent triggers using a minimal pair differing in only the requested deliverable. Build a matrix of intended and observed routes, including abstentions. Resolve overlaps by output first, permission second, specificity third. Preserve explicit user selection when safe. Return a narrowed description and one counterexample for each side.
+
+## Worked example
+
+Two tools both say audit, one checks links, one checks dates. Separate triggers.
+
+Use separate link and timeline prompts and expected routes.
+
+**Boundary case** — The request says only check it. Ask which output is needed.

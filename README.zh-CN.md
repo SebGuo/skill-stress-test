@@ -36,4 +36,6 @@ npx skills add SebGuo/skill-stress-test --skill agent-skill-benchmark-lab
 
 使用 Python 3.9 或以上版本运行 `python3 tests/check.py`，离线检查文件、链接和[测试用例](tests/routes.json)。实际模型表现需用[示例](EXAMPLES.md)另行测试。
 
-[全部 16 项技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
+[全部技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
+
+[配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。

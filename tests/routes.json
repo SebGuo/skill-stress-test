@@ -1,37 +1,62 @@
 [
   {
-    "skill": "agent-skill-benchmark-lab",
-    "accept": "Compare the old and new skills on the same four tasks.",
-    "accept_zh": "用配对样本比较两个版本的表现",
-    "reject": "Which of these two overlapping skills should handle a draft-only request?",
-    "route_instead": "agent-skill-conflict-detector"
-  },
-  {
-    "skill": "agent-skill-conflict-detector",
-    "accept": "Which of these two overlapping skills should handle a draft-only request?",
-    "accept_zh": "处理技能之间的触发冲突",
-    "reject": "Audit this skill for unsafe writes and missing required files.",
-    "route_instead": "agent-skill-quality-auditor"
+    "skill": "agent-skill-architect",
+    "accept": "Design an invoice reviewer with optional OCR.",
+    "accept_zh": "设计发票审核技能，OCR 可选。",
+    "expected": "Specify text input fallback and a readable invoice fixture.",
+    "boundary": "Two required steps depend on each other.",
+    "boundary_expected": "Break the cycle before packaging.",
+    "reject": "Rate a clear skill that sends drafts without permission.",
+    "reject_zh": "一个技能未经许可就发送草稿，如何评分？",
+    "route_instead": "agent-skill-quality-auditor",
+    "sha256": "f96ad740bc5625fca50ca2b6c344cfbf54aabfb0dad9c11eeb4b2ef5627ab1a0"
   },
   {
     "skill": "agent-skill-quality-auditor",
-    "accept": "Audit this skill for unsafe writes and missing required files.",
-    "accept_zh": "审查单个技能的依赖、安全性和可验证性",
-    "reject": "Design a reusable skill for reviewing supplier invoices.",
-    "route_instead": "agent-skill-architect"
+    "accept": "Rate a clear skill that sends drafts without permission.",
+    "accept_zh": "一个技能未经许可就发送草稿，如何评分？",
+    "expected": "Block release independently of total and add an approval test.",
+    "boundary": "Only metadata is available.",
+    "boundary_expected": "Do not score unseen instructions.",
+    "reject": "Two tools both say audit, one checks links, one checks dates. Separate triggers.",
+    "reject_zh": "两个审查工具一个看链接一个看日期，怎么分流？",
+    "route_instead": "agent-skill-conflict-detector",
+    "sha256": "7a89fda6fcb8155b02665fcf1f7c16b0c0f5f360bed82ccb74670ae42e67900f"
   },
   {
-    "skill": "agent-skill-architect",
-    "accept": "Design a reusable skill for reviewing supplier invoices.",
-    "accept_zh": "把重复任务设计成可测试的技能",
-    "reject": "Plan a migration for a skill that drops an output field.",
-    "route_instead": "agent-skill-lifecycle-manager"
+    "skill": "agent-skill-conflict-detector",
+    "accept": "Two tools both say audit, one checks links, one checks dates. Separate triggers.",
+    "accept_zh": "两个审查工具一个看链接一个看日期，怎么分流？",
+    "expected": "Use separate link and timeline prompts and expected routes.",
+    "boundary": "The request says only check it.",
+    "boundary_expected": "Ask which output is needed.",
+    "reject": "A passed only before, B passed only after. Compare results.",
+    "reject_zh": "甲只在旧版通过，乙只在新版通过，比较表现。",
+    "route_instead": "agent-skill-benchmark-lab",
+    "sha256": "798fc3ae9148db0eeb921604981f809437c9b3a1039c7ecf64c3131397b35e31"
+  },
+  {
+    "skill": "agent-skill-benchmark-lab",
+    "accept": "A passed only before, B passed only after. Compare results.",
+    "accept_zh": "甲只在旧版通过，乙只在新版通过，比较表现。",
+    "expected": "One win and one loss, zero percentage point change.",
+    "boundary": "No matched pairs.",
+    "boundary_expected": "Report insufficient evidence without a rate.",
+    "reject": "A canary breaks an existing output field. Plan recovery.",
+    "reject_zh": "灰度发布破坏原有字段，怎么回滚？",
+    "route_instead": "agent-skill-lifecycle-manager",
+    "sha256": "d2e6ef80c072e73a86da55d58548f8267c44c12854d5770f145e07e14ab799b7"
   },
   {
     "skill": "agent-skill-lifecycle-manager",
-    "accept": "Plan a migration for a skill that drops an output field.",
-    "accept_zh": "规划版本升级、兼容迁移与回滚",
-    "reject": "Compare the old and new skills on the same four tasks.",
-    "route_instead": "agent-skill-benchmark-lab"
+    "accept": "A canary breaks an existing output field. Plan recovery.",
+    "accept_zh": "灰度发布破坏原有字段，怎么回滚？",
+    "expected": "Halt rollout and verify a compatible recovery reference.",
+    "boundary": "The prior reference is missing.",
+    "boundary_expected": "Stop and locate a verified recovery point.",
+    "reject": "Design an invoice reviewer with optional OCR.",
+    "reject_zh": "设计发票审核技能，OCR 可选。",
+    "route_instead": "agent-skill-architect",
+    "sha256": "b40a714b0316114cf2834837b0aabe460061855fe8d4be1ef8634b2009bbf963"
   }
 ]
