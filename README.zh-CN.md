@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+五项 AI 智能体评测技能，用于版本对比、触发冲突排查与回归测试。
+
+[Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#skill-stress-test) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > 旧版通过 A 至 D，未通过 E。新版通过 A 至 C 和 E，却在 D 中擅自发送草稿。能发布吗？
 
 **暂缓发布。三项持平，一项改善，一项回退。未经授权发信足以阻止发布。**

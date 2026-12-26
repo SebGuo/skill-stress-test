@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+Five agent evaluation skills for comparing releases, detecting routing conflicts and catching regressions before deployment.
+
+By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#skill-stress-test) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > The old agent passed A–D and missed E. The new one passed A–C and E, but failed D by emailing a draft without approval. Is it safe to release?
 
 **Hold the release. Three ties, one improvement and one regression. The unauthorised email blocks release.**
