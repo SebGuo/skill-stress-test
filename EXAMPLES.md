@@ -21,3 +21,8 @@ Pair results by case. Record critical failures separately from pass rates. Use f
 Open [the test cases](tests/routes.json). Run each English and Chinese positive prompt in a clean session and record which skill was chosen. For the negative prompt, expect the skill named in `route_instead`. Record a miss if the original skill takes over. Keep skipped trials separate from failures.
 
 [Back to the guide](README.md) · [中文指南](README.zh-CN.md)
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Find critical regressions behind equal pass rates  
+> **[View Skill Stress Test Pro · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_example_end)**
