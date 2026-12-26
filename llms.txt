@@ -1,0 +1,23 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Skill Stress Test
+
+- [Examples](https://github.com/SebGuo/skill-stress-test/blob/main/EXAMPLES.md)
+- [agent-skill-architect](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-architect/SKILL.md): Design a reusable agent skill from a repeated workflow. Use for scope, inputs, routing and deliverable design before implementation.
+- [agent-skill-quality-auditor](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-quality-auditor/SKILL.md): Audit one skill for reliability and safety. Use for an implementation review, evidence-based verdict or minimal repair before release.
+- [agent-skill-conflict-detector](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-conflict-detector/SKILL.md): Compare overlapping agent skills and resolve routing conflicts. Use when several skills match one prompt or their permissions differ.
+- [agent-skill-benchmark-lab](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-benchmark-lab/SKILL.md): Benchmark a skill against a baseline with paired trials. Use for repeatable behavioural comparisons, regressions or uncertain quality gains.
+- [agent-skill-lifecycle-manager](https://raw.githubusercontent.com/SebGuo/skill-stress-test/main/skills/agent-skill-lifecycle-manager/SKILL.md): Plan skill releases, migration and rollback. Use for versioning, deprecation, dependency changes and evidence-based retirement.
