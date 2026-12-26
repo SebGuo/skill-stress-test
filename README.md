@@ -32,6 +32,14 @@ Review the [instructions](skills/agent-skill-benchmark-lab/SKILL.md) before inst
 | [agent-skill-architect](skills/agent-skill-architect/SKILL.md) | Design a reusable skill for reviewing supplier invoices. |
 | [agent-skill-lifecycle-manager](skills/agent-skill-lifecycle-manager/SKILL.md) | Plan a migration for a skill that drops an output field. |
 
+## Optional Pro workflow
+
+The free instructions work independently. For repeated checks, the Pro package adds local CSV processing, an Excel template and an example report.
+
+- $24.99 · [Compare paired skill tests and flag critical regressions](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=skillstresstest)
+
+I may earn a commission if you register through this link and make a qualifying purchase.
+
 ## Verify your copy
 
 Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
