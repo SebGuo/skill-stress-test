@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+<a href="https://sebguo.github.io/agent-skills/media/skill-stress-test-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/skill-stress-test-pro.png" alt="Skill Stress Test Pro" title="Skill Stress Test Pro"></a>
+
+**[观看 30 秒演示 ↗](https://sebguo.github.io/agent-skills/#demo-skill-stress-test-pro)**
+
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 找出相同通过率下的关键回归  
