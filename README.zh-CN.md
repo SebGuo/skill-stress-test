@@ -4,6 +4,11 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 找出相同通过率下的关键回归  
+> **[查看 Skill Stress Test Pro · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_1)**
+
 五项 AI 智能体评测技能，用于版本对比、触发冲突排查与回归测试。
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#skill-stress-test) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
