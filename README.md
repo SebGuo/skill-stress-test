@@ -1,2 +1,35 @@
-# skill-stress-test
-Two agents scored 80%. Which one broke your workflow? Five skills for agent evals, routing conflicts, regression tests and releases.
+# Skill Stress Test
+
+**Both agents scored 80%. Which one would you ship?**
+
+[简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/skill-stress-test/archive/refs/heads/main.zip)
+
+> The old agent passed A–D and missed E. The new one passed A–C and E, but failed D by emailing a draft without approval. Is it safe to release?
+
+**Hold the release. Three ties, one improvement and one regression. The unauthorised email blocks release.**
+
+Pair results by case. Record critical failures separately from pass rates. Use fictional messages and a test double that cannot send mail.
+
+## Try one skill
+
+```sh
+npx skills add SebGuo/skill-stress-test --skill agent-skill-benchmark-lab
+```
+
+Review the [instructions](skills/agent-skill-benchmark-lab/SKILL.md) before installing. The command uses the [Skills CLI](https://github.com/vercel-labs/skills). To try it manually, copy the selected folder to your project’s `.agents/skills/` or `.claude/skills/` directory. Start a new session and try the example above with fictional data.
+
+## Choose by task
+
+| Skill | Example request |
+|---|---|
+| [agent-skill-benchmark-lab](skills/agent-skill-benchmark-lab/SKILL.md) | Compare the old and new skills on the same four tasks. |
+| [agent-skill-conflict-detector](skills/agent-skill-conflict-detector/SKILL.md) | Which of these two overlapping skills should handle a draft-only request? |
+| [agent-skill-quality-auditor](skills/agent-skill-quality-auditor/SKILL.md) | Audit this skill for unsafe writes and missing required files. |
+| [agent-skill-architect](skills/agent-skill-architect/SKILL.md) | Design a reusable skill for reviewing supplier invoices. |
+| [agent-skill-lifecycle-manager](skills/agent-skill-lifecycle-manager/SKILL.md) | Plan a migration for a skill that drops an output field. |
+
+## Verify your copy
+
+Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
+
+[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)

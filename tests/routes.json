@@ -1,0 +1,37 @@
+[
+  {
+    "skill": "agent-skill-benchmark-lab",
+    "accept": "Compare the old and new skills on the same four tasks.",
+    "accept_zh": "用配对样本比较两个版本的表现",
+    "reject": "Which of these two overlapping skills should handle a draft-only request?",
+    "route_instead": "agent-skill-conflict-detector"
+  },
+  {
+    "skill": "agent-skill-conflict-detector",
+    "accept": "Which of these two overlapping skills should handle a draft-only request?",
+    "accept_zh": "处理技能之间的触发冲突",
+    "reject": "Audit this skill for unsafe writes and missing required files.",
+    "route_instead": "agent-skill-quality-auditor"
+  },
+  {
+    "skill": "agent-skill-quality-auditor",
+    "accept": "Audit this skill for unsafe writes and missing required files.",
+    "accept_zh": "审查单个技能的依赖、安全性和可验证性",
+    "reject": "Design a reusable skill for reviewing supplier invoices.",
+    "route_instead": "agent-skill-architect"
+  },
+  {
+    "skill": "agent-skill-architect",
+    "accept": "Design a reusable skill for reviewing supplier invoices.",
+    "accept_zh": "把重复任务设计成可测试的技能",
+    "reject": "Plan a migration for a skill that drops an output field.",
+    "route_instead": "agent-skill-lifecycle-manager"
+  },
+  {
+    "skill": "agent-skill-lifecycle-manager",
+    "accept": "Plan a migration for a skill that drops an output field.",
+    "accept_zh": "规划版本升级、兼容迁移与回滚",
+    "reject": "Compare the old and new skills on the same four tasks.",
+    "route_instead": "agent-skill-benchmark-lab"
+  }
+]
