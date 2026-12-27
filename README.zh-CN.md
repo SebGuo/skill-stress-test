@@ -11,7 +11,7 @@
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 找出相同通过率下的关键回归  
-> **[查看 Skill Stress Test Pro · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_1)**
+> **[查看 Skill Stress Test Pro · $24.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=gh_stress_zh_skill1)**
 
 五项 AI 智能体评测技能，用于版本对比、触发冲突排查与回归测试。
 
@@ -48,3 +48,5 @@ npx skills add SebGuo/skill-stress-test --skill agent-skill-benchmark-lab
 [全部技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
 
 [配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
