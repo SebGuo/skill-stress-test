@@ -11,7 +11,7 @@
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Find critical regressions behind equal pass rates  
-> **[View Skill Stress Test Pro · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_0)**
+> **[View Skill Stress Test Pro · $24.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=gh_stress_en_skill1)**
 
 Five agent evaluation skills for comparing releases, detecting routing conflicts and catching regressions before deployment.
 
@@ -41,7 +41,7 @@ Review the [instructions](skills/agent-skill-benchmark-lab/SKILL.md) before inst
 | [agent-skill-architect](skills/agent-skill-architect/SKILL.md) | Design a reusable skill for reviewing supplier invoices. |
 | [agent-skill-lifecycle-manager](skills/agent-skill-lifecycle-manager/SKILL.md) | Plan a migration for a skill that drops an output field. |
 
-**[Find critical regressions behind equal pass rates · $24.99](https://www.agensi.io/skills/skill-stress-test-pro?utm_source=gh_skillstresstest_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Find critical regressions behind equal pass rates · $24.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/skill-stress-test-pro&utm_source=gh_stress_en_skill2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Verify your copy
 
@@ -50,3 +50,5 @@ Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test ca
 [All skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Web3 to Fintech](https://github.com/SebGuo/web3-to-fintech) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight)
 
 [Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
