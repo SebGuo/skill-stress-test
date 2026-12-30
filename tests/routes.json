@@ -45,7 +45,7 @@
     "reject": "A canary breaks an existing output field. Plan recovery.",
     "reject_zh": "灰度发布破坏原有字段，怎么回滚？",
     "route_instead": "agent-skill-lifecycle-manager",
-    "sha256": "d2e6ef80c072e73a86da55d58548f8267c44c12854d5770f145e07e14ab799b7"
+    "sha256": "5367822155b67fab36f7db1e343c59587b91d0167e8d8f72179e546e623c6139"
   },
   {
     "skill": "agent-skill-lifecycle-manager",

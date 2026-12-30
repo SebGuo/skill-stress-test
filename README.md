@@ -52,3 +52,7 @@ Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test ca
 [Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
 
 I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
+
+## License for the free skill
+
+The [free agent-skill-benchmark-lab instructions](skills/agent-skill-benchmark-lab/SKILL.md) are available under the [Mozilla Public License 2.0](skills/agent-skill-benchmark-lab/LICENSE). This grant applies only to that file. It does not cover the Pro product, other skills, or earlier versions without the notice.

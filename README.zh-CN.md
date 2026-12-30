@@ -50,3 +50,7 @@ npx skills add SebGuo/skill-stress-test --skill agent-skill-benchmark-lab
 [配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。
 
 我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
+
+## 免费版许可
+
+[免费版 agent-skill-benchmark-lab 说明文件](skills/agent-skill-benchmark-lab/SKILL.md) 采用 [Mozilla Public License 2.0](skills/agent-skill-benchmark-lab/LICENSE)。本次授权仅适用于该文件，不包括 Pro 产品、其他技能及未附许可声明的历史版本。
